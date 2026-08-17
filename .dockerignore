@@ -1,0 +1,39 @@
+# .NET
+bin/
+obj/
+**/*.csproj.user
+**/*.vspscc
+*.user
+*.userosscache
+*.sln.docstates
+
+# Node.js
+node_modules
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+pnpm-error.log*
+
+# Build outputs
+dist
+build
+*.pub
+
+# IDEs
+.vscode/
+.idea*
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Misc
+.dockerignore
+Dockerfile
+docker-compose.yml
+README.md
+.git
+.gitignore
+LICENSE
